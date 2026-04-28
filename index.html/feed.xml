@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ValueCrafters Remodeling - Home Remodeling News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest home remodeling news and tips from ValueCrafters Remodeling in San Diego, CA.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 28 Apr 2026 18:29:11 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@valuecraftersremodeling.com (ValueCrafters Remodeling)</managingEditor>
+    <webMaster>info@valuecraftersremodeling.com (ValueCrafters Remodeling)</webMaster>
+    
+  </channel>
+</rss>
